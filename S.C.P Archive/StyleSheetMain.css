@@ -1,0 +1,15 @@
+﻿body {
+    background-image: url('pictures/mainbackground.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    text-align: center;
+}
+
+a {
+    margin-top: auto;
+    font-size: 50px;
+    color:white
+}
