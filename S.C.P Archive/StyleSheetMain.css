@@ -2,14 +2,29 @@
     background-image: url('pictures/mainbackground.png');
     background-repeat: no-repeat;
     background-size: cover;
+    margin: 0;
+    font-family: "Courier New", Courier, monospace;
 }
-
+#content {
+    margin-left: 29%;
+    width: 42%;
+    text-align: center;
+    background-color:white;
+}
 h1 {
     text-align: center;
 }
-
-a {
-    margin-top: auto;
-    font-size: 50px;
-    color:white
+#nav {
+    position: fixed;
+    top: 30vh;
+    left: 5vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
 }
+
+    #nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 3vw;
+    }

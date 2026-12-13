@@ -67,20 +67,42 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="pictures\096-4px.png" />
+    <Content Include="pictures\logo2.png" />
+    <Content Include="pictures\scp-096.png" />
+    <Content Include="pictures\symobol.png" />
+    <Content Include="scp-096.aspx" />
     <Content Include="HomePage.aspx" />
-    <Content Include="HtmlPage1.html" />
-    <Content Include="pictures\HtmlPage1.html" />
-    <Content Include="pictures\HtmlPage2.html" />
-    <Content Include="pictures\HtmlPage3.html" />
     <Content Include="pictures\Logo.png" />
     <Content Include="pictures\mainbackground.png" />
-    <Content Include="pictures\StyleSheet2.css" />
+    <Content Include="pictures\scp-049-XRAY.png" />
+    <Content Include="pictures\SCP-049.png" />
+    <Content Include="pictures\scp-106.png" />
+    <Content Include="pictures\scp-173.png" />
+    <Content Include="pictures\scp-323-a.png" />
+    <Content Include="pictures\scp-323-b.jpg" />
+    <Content Include="pictures\scp-610.png" />
+    <Content Include="pictures\scp-682.jpg" />
+    <Content Include="scp-001.aspx" />
+    <Content Include="scp-049.aspx" />
+    <Content Include="scp-106.aspx" />
+    <Content Include="scp-173.aspx" />
+    <Content Include="scp-323.aspx" />
+    <Content Include="scp-610.aspx" />
+    <Content Include="scp-682.aspx" />
     <Content Include="sighnUp.aspx" />
     <Content Include="SignIn.aspx" />
     <Content Include="StyleSheetMain.css" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="scp-096.aspx.cs">
+      <DependentUpon>scp-096.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-096.aspx.designer.cs">
+      <DependentUpon>scp-096.aspx</DependentUpon>
+    </Compile>
     <Compile Include="HomePage.aspx.cs">
       <DependentUpon>HomePage.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -89,6 +111,55 @@
       <DependentUpon>HomePage.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="scp-001.aspx.cs">
+      <DependentUpon>scp-001.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-001.aspx.designer.cs">
+      <DependentUpon>scp-001.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="scp-049.aspx.cs">
+      <DependentUpon>scp-049.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-049.aspx.designer.cs">
+      <DependentUpon>scp-049.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="scp-106.aspx.cs">
+      <DependentUpon>scp-106.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-106.aspx.designer.cs">
+      <DependentUpon>scp-106.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="scp-173.aspx.cs">
+      <DependentUpon>scp-173.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-173.aspx.designer.cs">
+      <DependentUpon>scp-173.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="scp-323.aspx.cs">
+      <DependentUpon>scp-323.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-323.aspx.designer.cs">
+      <DependentUpon>scp-323.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="scp-610.aspx.cs">
+      <DependentUpon>scp-610.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-610.aspx.designer.cs">
+      <DependentUpon>scp-610.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="scp-682.aspx.cs">
+      <DependentUpon>scp-682.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="scp-682.aspx.designer.cs">
+      <DependentUpon>scp-682.aspx</DependentUpon>
+    </Compile>
     <Compile Include="sighnUp.aspx.cs">
       <DependentUpon>sighnUp.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
